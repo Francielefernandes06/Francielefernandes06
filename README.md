@@ -13,16 +13,20 @@
 <img src="img/header.svg" width="100%" alt="Franciele Fernandes" />
 
 <br/>
+<br/>
 
-<p align="center">
+<p align="center" style="margin-top: 200px;">
   <a href="https://www.linkedin.com/in/desenvolvedora-franciele-fernandes/">
-    <img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-60a5fa?style=for-the-badge&logo=linkedin&logoColor=11131b" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Francielefernandes06">
-    <img src="https://img.shields.io/badge/GITHUB-11131b?style=for-the-badge&logo=github&logoColor=60a5fa" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-60a5fa?style=for-the-badge&logo=github&logoColor=11131b" alt="GitHub" />
   </a>
-  <a href="mailto:SEU_EMAIL">
+  <a href="mailto:francielefernandes126@gmail.com">
     <img src="https://img.shields.io/badge/CONTATO-60a5fa?style=for-the-badge&logo=gmail&logoColor=11131b" alt="Contato por e-mail" />
+  </a>
+  <a href="https://wa.me/5584994285704">
+    <img src="https://img.shields.io/badge/WHATSAPP-60a5fa?style=for-the-badge&logo=whatsapp&logoColor=11131b" alt="WhatsApp" />
   </a>
 </p>
 
