@@ -1,69 +1,300 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img">
-<title>Sobre mim — Desenvolvedora Full Stack</title>
-<rect x=".5" y=".5" width="879" height="329" rx="12" fill="#11131b" stroke="#23273a"/>
-<path d="M10 24 V10 H24 M856 10 H870 V24 M10 306 V320 H24 M856 320 H870 V306" fill="none" stroke="#23273a" stroke-width="1.5"/>
-<defs>
-<clipPath id="profileClip"><rect width="880" height="330" rx="12"/></clipPath>
-<linearGradient id="profileGlow" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#60a5fa" stop-opacity="0"/>
-<stop offset="1" stop-color="#60a5fa" stop-opacity=".10"/>
-</linearGradient>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 880 350"
+     width="880"
+     height="350"
+     role="img">
 
-<g clip-path="url(#profileClip)">
-<rect x="0" y="-70" width="880" height="70" fill="url(#profileGlow)">
-<animateTransform attributeName="transform" type="translate" values="0 0;0 400" dur="7s" repeatCount="indefinite"/>
-</rect>
-</g>
+  <title>Sobre mim — Desenvolvedora Full Stack</title>
 
-<text x="40" y="52" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="18" fill="#e6e7ee">
-Desenvolvedora Full Stack com mais de 4 anos de experiência
-</text>
-<text x="40" y="80" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="18" fill="#e6e7ee">
-na construção de aplicações web e APIs. Gosto de transformar
-</text>
-<text x="40" y="108" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="18" fill="#e6e7ee">
-problemas reais em soluções funcionais, escaláveis e bem estruturadas.
-</text>
+  <defs>
+    <linearGradient id="blueGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
 
-<line x1="40" y1="134" x2="840" y2="134" stroke="#23273a"/>
-<rect x="40" y="132" width="0" height="4" rx="2" fill="#60a5fa">
-<animate attributeName="width" from="0" to="56" dur="1s" begin=".3s" fill="freeze"/>
-</rect>
+    <radialGradient id="backgroundGlow">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#11131b" stop-opacity="0"/>
+    </radialGradient>
 
-<g opacity="0">
-<animate attributeName="opacity" from="0" to="1" dur=".4s" begin=".4s" fill="freeze"/>
-<rect x="42" y="162" width="8" height="8" fill="#22d3ee" transform="rotate(45 46 166)"/>
-<text x="64" y="171" font-family="monospace" font-size="12" font-weight="700" fill="#22d3ee" letter-spacing="2">EXPERIÊNCIA</text>
-<text x="200" y="172" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="16" fill="#e6e7ee">4+ anos com aplicações web, APIs e integrações</text>
-</g>
+    <style>
+      .blue {
+        fill: url(#blueGradient);
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+      }
 
-<g opacity="0">
-<animate attributeName="opacity" from="0" to="1" dur=".4s" begin=".55s" fill="freeze"/>
-<rect x="42" y="194" width="8" height="8" fill="#a78bfa" transform="rotate(45 46 198)"/>
-<text x="64" y="203" font-family="monospace" font-size="12" font-weight="700" fill="#a78bfa" letter-spacing="2">STACK</text>
-<text x="200" y="204" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="16" fill="#e6e7ee">PHP, Laravel, Symfony, JavaScript, React e SQL</text>
-</g>
+      .muted {
+        fill: #929bb0;
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        font-weight: 500;
+        letter-spacing: 1.8px;
+      }
 
-<g opacity="0">
-<animate attributeName="opacity" from="0" to="1" dur=".4s" begin=".70s" fill="freeze"/>
-<rect x="42" y="226" width="8" height="8" fill="#4ade80" transform="rotate(45 46 230)"/>
-<text x="64" y="235" font-family="monospace" font-size="12" font-weight="700" fill="#4ade80" letter-spacing="2">PROJETO</text>
-<text x="200" y="236" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="16" fill="#e6e7ee">ClinicFlow · Java 21, Spring Boot e Angular</text>
-</g>
+      .mainText {
+        fill: #e8edf8;
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        font-weight: 600;
+        letter-spacing: -0.45px;
+      }
 
-<g opacity="0">
-<animate attributeName="opacity" from="0" to="1" dur=".4s" begin=".85s" fill="freeze"/>
-<rect x="42" y="258" width="8" height="8" fill="#f472b6" transform="rotate(45 46 262)"/>
-<text x="64" y="267" font-family="monospace" font-size="12" font-weight="700" fill="#f472b6" letter-spacing="2">FOCO ATUAL</text>
-<text x="200" y="268" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="16" fill="#e6e7ee">Arquitetura, Java, IA aplicada e automação</text>
-</g>
+      .smallText {
+        fill: #aab4ca;
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        font-weight: 400;
+        letter-spacing: 0.1px;
+      }
 
-<g opacity="0">
-<animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1s" fill="freeze"/>
-<rect x="42" y="290" width="8" height="8" fill="#fb923c" transform="rotate(45 46 294)"/>
-<text x="64" y="299" font-family="monospace" font-size="12" font-weight="700" fill="#fb923c" letter-spacing="2">FORMAÇÃO</text>
-<text x="200" y="300" font-family="Segoe UI,Inter,Roboto,Arial,sans-serif" font-size="16" fill="#e6e7ee">Análise e Desenvolvimento de Sistemas · IFRN</text>
-</g>
+      .glow {
+        animation: glow 6s ease-in-out infinite;
+      }
+
+      .floating {
+        animation: floating 7s ease-in-out infinite;
+      }
+
+      .floating2 {
+        animation: floating 8s ease-in-out infinite reverse;
+      }
+
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 5s ease-in-out infinite;
+      }
+
+      .borderFlow {
+        stroke-dasharray: 90 2700;
+        animation: borderFlow 18s linear infinite;
+      }
+
+      .wave {
+        animation: wave 9s ease-in-out infinite;
+      }
+
+      .wave2 {
+        animation: wave 12s ease-in-out infinite reverse;
+      }
+
+      .dot {
+        animation: dotPulse 4s ease-in-out infinite;
+      }
+
+      @keyframes glow {
+        0%, 100% { opacity: .2; }
+        50% { opacity: .5; }
+      }
+
+      @keyframes floating {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-4px); }
+      }
+
+      @keyframes pulse {
+        0%, 100% { opacity: .65; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.04); }
+      }
+
+      @keyframes borderFlow {
+        to { stroke-dashoffset: -2790; }
+      }
+
+      @keyframes wave {
+        0%, 100% { transform: translateX(0); }
+        50% { transform: translateX(12px); }
+      }
+
+      @keyframes dotPulse {
+        0%, 100% { opacity: .3; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="350" rx="14" fill="#11131b"/>
+
+  <ellipse cx="690" cy="85" rx="230" ry="170"
+           fill="url(#backgroundGlow)" class="glow"/>
+
+  <ellipse cx="120" cy="310" rx="190" ry="100"
+           fill="url(#backgroundGlow)" class="glow"/>
+
+  <!-- Border -->
+  <rect x="1" y="1" width="878" height="348"
+        rx="13" fill="none" stroke="#23273a"/>
+
+  <rect x="1" y="1" width="878" height="348"
+        rx="13" fill="none"
+        stroke="url(#blueGradient)"
+        stroke-width="1.5"
+        class="borderFlow"/>
+
+  <!-- Decorative particles -->
+  <circle cx="780" cy="55" r="3" class="blue dot"/>
+  <circle cx="810" cy="85" r="2" class="blue dot"/>
+  <circle cx="745" cy="105" r="2.5" class="blue dot"/>
+  <circle cx="115" cy="285" r="2" class="blue dot"/>
+  <circle cx="145" cy="310" r="3" class="blue dot"/>
+
+  <!-- Header -->
+  <g class="floating">
+    <circle cx="57" cy="53" r="18"
+            fill="#2563eb" opacity=".15"/>
+
+    <circle cx="57" cy="53" r="10"
+            fill="none" stroke="#60a5fa"
+            stroke-width="1.5" class="pulse"/>
+
+    <path d="M52 53 L56 57 L63 48"
+          fill="none" stroke="#60a5fa"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <text x="88" y="49"
+          class="mainText"
+          font-size="23"
+          font-weight="700">
+      Sobre mim
+    </text>
+
+    <text x="88" y="68"
+          class="muted"
+          font-size="10"
+          letter-spacing="2">
+      FULL STACK DEVELOPER
+    </text>
+  </g>
+
+  <!-- Main introduction -->
+  <g class="floating2">
+    <text x="45" y="119"
+          class="mainText"
+          font-size="17"
+          font-weight="600">
+      Desenvolvedora Full Stack com mais de 4 anos de experiência
+    </text>
+
+    <text x="45" y="146"
+          class="smallText"
+          font-size="13">
+      na construção de aplicações web e APIs. Gosto de transformar
+    </text>
+
+    <text x="45" y="167"
+          class="smallText"
+          font-size="13">
+      problemas reais em soluções funcionais, escaláveis e bem estruturadas.
+    </text>
+  </g>
+
+  <!-- Divider -->
+  <rect x="45" y="190" width="790" height="1"
+        fill="#23273a"/>
+
+  <rect x="45" y="190" width="120" height="2"
+        rx="1" fill="url(#blueGradient)"
+        class="pulse"/>
+
+  <!-- Experience -->
+  <g class="floating">
+    <circle cx="57" cy="225" r="10"
+            fill="#2563eb" opacity=".18"/>
+
+    <path d="M52 225h10 M57 220v10"
+          stroke="#60a5fa" stroke-width="1.5"
+          stroke-linecap="round"/>
+
+    <text x="78" y="222" class="blue" font-size="12">
+      EXPERIÊNCIA
+    </text>
+
+    <text x="78" y="241" class="smallText" font-size="11">
+      4+ anos com aplicações web, APIs e integrações
+    </text>
+  </g>
+
+  <!-- Stack -->
+  <g class="floating2">
+    <circle cx="457" cy="225" r="10"
+            fill="#2563eb" opacity=".18"/>
+
+    <path d="M452 221h10v8h-10z"
+          fill="none" stroke="#60a5fa"
+          stroke-width="1.3"/>
+
+    <text x="478" y="222" class="blue" font-size="12">
+      STACK
+    </text>
+
+    <text x="478" y="241" class="smallText" font-size="11">
+      PHP, Laravel, Symfony, JavaScript, React e SQL
+    </text>
+  </g>
+
+  <!-- Project -->
+  <g class="floating2">
+    <circle cx="57" cy="282" r="10"
+            fill="#2563eb" opacity=".18"/>
+
+    <path d="M52 282l5-5 5 5-5 5z"
+          fill="none" stroke="#60a5fa"
+          stroke-width="1.3"/>
+
+    <text x="78" y="279" class="blue" font-size="12">
+      PROJETO ATUAL
+    </text>
+
+    <text x="78" y="298" class="smallText" font-size="11">
+      ClinicFlow · Java 21, Spring Boot e Angular
+    </text>
+  </g>
+
+  <!-- Current focus -->
+  <g class="floating">
+    <circle cx="457" cy="282" r="10"
+            fill="#2563eb" opacity=".18"/>
+
+    <path d="M452 282h10 M457 277v10"
+          stroke="#60a5fa" stroke-width="1.5"
+          stroke-linecap="round"/>
+
+    <text x="478" y="279" class="blue" font-size="12">
+      FOCO ATUAL
+    </text>
+
+    <text x="478" y="298" class="smallText" font-size="11">
+      Arquitetura, Java, IA aplicada e automação
+    </text>
+  </g>
+
+  <!-- Bottom waves -->
+  <path d="M0 330 Q220 310 440 330 T880 330"
+        fill="none" stroke="#2563eb"
+        stroke-width="1" opacity=".25"
+        class="wave"/>
+
+  <path d="M0 338 Q220 318 440 338 T880 338"
+        fill="none" stroke="#60a5fa"
+        stroke-width="1" opacity=".2"
+        class="wave2"/>
+
+  <!-- Status -->
+  <circle cx="820" cy="322" r="3"
+          fill="#60a5fa" class="pulse"/>
+
+  <text x="810" y="326"
+        text-anchor="end"
+        font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="9"
+        font-weight="500"
+        fill="#71809d"
+        letter-spacing="1.2">
+    SYSTEM ONLINE · 2026
+  </text>
+
 </svg>
