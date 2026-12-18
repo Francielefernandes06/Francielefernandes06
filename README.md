@@ -33,9 +33,8 @@
 </div>
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="" />
+  <img src="img/about.svg" width="880" alt="" />
 </p>
-
 
 
 <h2 align="center">
