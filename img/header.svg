@@ -1,0 +1,256 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img">
+<title>Franciele Fernandes — Desenvolvedora Full Stack</title>
+
+<defs>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity=".13"/>
+  </pattern>
+
+  <radialGradient id="blueGlow" cx=".12" cy=".2" r=".65">
+    <stop offset="0" stop-color="#0755d9" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#0755d9" stop-opacity="0"/>
+  </radialGradient>
+
+  <radialGradient id="cyanGlow" cx=".9" cy=".9" r=".5">
+    <stop offset="0" stop-color="#0ea5e9" stop-opacity=".20"/>
+    <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+  </radialGradient>
+
+  <linearGradient id="name" x1="0" x2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".55" stop-color="#60a5fa"/>
+    <stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+
+  <clipPath id="reveal">
+    <rect x="0" y="0" width="0" height="360">
+      <animate attributeName="width" from="0" to="700"
+        dur="1.3s" begin=".15s" fill="freeze"/>
+    </rect>
+  </clipPath>
+
+  <style>
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+    .cursor {
+      animation: blink 1s steps(1) infinite;
+    }
+  </style>
+
+  <clipPath id="typing1">
+    <rect x="96" y="226" width="0" height="34">
+      <animate attributeName="width"
+        values="0;430;430;0;0"
+        keyTimes="0;.12;.23;.25;1"
+        dur="16s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
+
+  <clipPath id="typing2">
+    <rect x="96" y="226" width="0" height="34">
+      <animate attributeName="width"
+        values="0;0;400;400;0;0"
+        keyTimes="0;.25;.37;.48;.5;1"
+        dur="16s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
+
+  <clipPath id="typing3">
+    <rect x="96" y="226" width="0" height="34">
+      <animate attributeName="width"
+        values="0;0;430;430;0;0"
+        keyTimes="0;.5;.62;.73;.75;1"
+        dur="16s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
+
+  <clipPath id="typing4">
+    <rect x="96" y="226" width="0" height="34">
+      <animate attributeName="width"
+        values="0;0;370;370;0"
+        keyTimes="0;.75;.87;.98;1"
+        dur="16s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
+</defs>
+
+<!-- BACKGROUND -->
+<rect width="1200" height="360" rx="14" fill="#050914"/>
+<rect width="1200" height="360" rx="14" fill="url(#dots)"/>
+<rect width="1200" height="360" rx="14" fill="url(#blueGlow)"/>
+<rect width="1200" height="360" rx="14" fill="url(#cyanGlow)"/>
+
+<rect x=".5" y=".5" width="1199" height="359"
+  rx="14" fill="none" stroke="#1e3a5f"/>
+
+<!-- STATUS -->
+<circle cx="66" cy="52" r="4.5" fill="#38bdf8">
+  <animate attributeName="opacity"
+    values="1;.3;1" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+
+<text x="80" y="57"
+  font-family="monospace" font-size="12"
+  fill="#94a3b8" letter-spacing="1.5">
+  ~/franciele-fernandes · online · Brasil
+</text>
+
+<!-- NAME -->
+<clipPath id="reveal">
+  <rect x="0" y="0" width="0" height="380">
+    <animate attributeName="width"
+      from="0" to="760"
+      dur="1.5s" begin=".15s"
+      fill="freeze"/>
+  </rect>
+</clipPath>
+
+<g clip-path="url(#reveal)">
+  <text x="58" y="145"
+    font-family="Segoe UI, Arial, sans-serif"
+    font-size="65"
+    font-weight="800"
+    fill="url(#name)"
+    text-anchor="start"
+    letter-spacing="-1.5">
+    Franciele Fernandes
+  </text>
+</g>
+
+<rect x="62" y="170" width="0" height="4"
+  rx="2" fill="#2563eb">
+  <animate attributeName="width" from="0" to="120"
+    dur=".9s" begin=".9s" fill="freeze"/>
+</rect>
+
+<rect x="188" y="170" width="0" height="4"
+  rx="2" fill="#38bdf8">
+  <animate attributeName="width" from="0" to="36"
+    dur=".6s" begin="1.3s" fill="freeze"/>
+</rect>
+
+<!-- ROLE -->
+<text x="62" y="206"
+  font-family="monospace" font-size="14"
+  font-weight="700" fill="#60a5fa"
+  letter-spacing="2.2">
+  DESENVOLVEDORA FULL STACK
+</text>
+
+<!-- ANIMATED TEXT -->
+<text x="64" y="250"
+  font-family="monospace" font-size="22"
+  font-weight="700" fill="#38bdf8">›</text>
+
+<g clip-path="url(#typing1)">
+  <text x="96" y="250" font-family="monospace"
+    font-size="18" fill="#e2e8f0">
+    desenvolvendo aplicações web e APIs
+  </text>
+</g>
+
+<g clip-path="url(#typing2)">
+  <text x="96" y="250" font-family="monospace"
+    font-size="18" fill="#e2e8f0">
+    criando soluções com PHP e React
+  </text>
+</g>
+
+<g clip-path="url(#typing3)">
+  <text x="96" y="250" font-family="monospace"
+    font-size="18" fill="#e2e8f0">
+    integrando sistemas e automatizando processos
+  </text>
+</g>
+
+<g clip-path="url(#typing4)">
+  <text x="96" y="250" font-family="monospace"
+    font-size="18" fill="#e2e8f0">
+    explorando Java e Spring Boot
+  </text>
+</g>
+
+<!-- SKILLS -->
+<text x="64" y="290"
+  font-family="monospace" font-size="12"
+  fill="#64748b" letter-spacing="2">
+  BACKEND · FRONTEND · APIs · DATABASE · AUTOMATION
+</text>
+
+<!-- CODE EDITOR -->
+<g>
+  <rect x="690" y="70" width="456" height="224"
+    rx="12" fill="#0b1426" stroke="#1e3a5f"/>
+
+  <path d="M690 82 a12 12 0 0 1 12 -12
+    h432 a12 12 0 0 1 12 12 v18 h-456z"
+    fill="#101e35"/>
+
+  <circle cx="710" cy="86" r="5.5" fill="#ef4444"/>
+  <circle cx="728" cy="86" r="5.5" fill="#eab308"/>
+  <circle cx="746" cy="86" r="5.5" fill="#22c55e"/>
+
+  <text x="918" y="90" font-family="monospace"
+    font-size="12" fill="#94a3b8" text-anchor="middle">
+    franciele.ts
+  </text>
+
+  <!-- CODE -->
+  <g font-family="monospace" font-size="13.5">
+
+    <text x="722" y="128" fill="#475569" font-size="12">1</text>
+    <text x="742" y="128">
+      <tspan fill="#60a5fa">const</tspan>
+      <tspan fill="#e2e8f0"> franciele </tspan>
+      <tspan fill="#94a3b8">= {</tspan>
+    </text>
+
+    <text x="722" y="153" fill="#475569" font-size="12">2</text>
+    <text x="742" y="153">
+      <tspan fill="#38bdf8">  location</tspan>
+      <tspan fill="#94a3b8">: </tspan>
+      <tspan fill="#4ade80">"Jacaraú, PB"</tspan>
+      <tspan fill="#94a3b8">,</tspan>
+    </text>
+
+    <text x="722" y="178" fill="#475569" font-size="12">3</text>
+    <text x="742" y="178">
+      <tspan fill="#38bdf8">  role</tspan>
+      <tspan fill="#94a3b8">: </tspan>
+      <tspan fill="#4ade80">"Full Stack Developer"</tspan>
+      <tspan fill="#94a3b8">,</tspan>
+    </text>
+
+    <text x="722" y="203" fill="#475569" font-size="12">4</text>
+    <text x="742" y="203">
+      <tspan fill="#38bdf8">  experience</tspan>
+      <tspan fill="#94a3b8">: </tspan>
+      <tspan fill="#4ade80">"4+ years"</tspan>
+      <tspan fill="#94a3b8">,</tspan>
+    </text>
+
+    <text x="722" y="228" fill="#475569" font-size="12">5</text>
+    <text x="742" y="228">
+      <tspan fill="#38bdf8">  stack</tspan>
+      <tspan fill="#94a3b8">: [</tspan>
+      <tspan fill="#4ade80">"PHP", "React"</tspan>
+      <tspan fill="#94a3b8">,</tspan>
+    </text>
+
+    <text x="742" y="253">
+      <tspan fill="#4ade80">    "Laravel", "SQL", "Docker"</tspan>
+      <tspan fill="#94a3b8">],</tspan>
+    </text>
+
+    <text x="722" y="278" fill="#475569" font-size="12">6</text>
+    <text x="742" y="278" fill="#94a3b8">};</text>
+
+  </g>
+
+  <rect x="756" y="265" width="9" height="16"
+    fill="#38bdf8" class="cursor"/>
+</g>
+
+</svg>
